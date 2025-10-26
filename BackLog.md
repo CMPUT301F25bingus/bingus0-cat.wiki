@@ -1,6 +1,6 @@
 # Sprint Plan — Next Weekly Meeting
 
-**Dates:** <Oct. 21st > → <Oct. 28th>  
+**Dates:** Oct. 21st -> Oct. 28th
 
 ## Scope (Committed Stories for this sprint)
 We each take **1–2 small stories** that minimize dependencies. Larger stories stay for later.
@@ -39,11 +39,10 @@ We each take **1–2 small stories** that minimize dependencies. Larger stories 
 
 ## Acceptance Criteria (per story)
 - **#16 Accept invitation**
-  - Given an entrant with a pending invitation, when they tap “Accept”, then `registrations/{entrantId}` is created with `status=active` and invitation becomes `accepted`.
+  - **TODO**
 
 - **#17 Decline invitation**
-  - Given an entrant with a pending invitation, when they tap “Decline”, then invitation becomes `declined`.
-
+  - **TODO**
 ---
 
 ## Meeting Agenda (next week)
