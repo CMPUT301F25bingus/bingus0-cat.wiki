@@ -6,23 +6,23 @@
 We each take **1–2 small stories** that minimize dependencies. Larger stories stay for later.
 
 - **Basma(Event/QR/Poster)**
-  -  
+ 
 
 - **Ipsa (WaitingList)**
-  -  
+    
 
 - **Raahim (LotteryService)**
-  - 
+  
 
 - **Sara (Invitation/Registration)**
   - #16 — US 01.05.02 Accept invitation - 3 Story Points
   - #17 — US 01.05.03 Decline invitation - 3 Story Points
 
 - **Maansi (NotificationService)**
-  -  
+   
 
 - **Zach (Profile/Admin Profiles)**
-  - 
+  
 
 ---
 
