@@ -6,7 +6,9 @@
 We each take **1–2 small stories** that minimize dependencies. Larger stories stay for later.
 
 - **Basma(Event/QR/Poster)**
- 
+ - #23 — US 02.01.01 Create event + generate QR (6)
+ - #24 — US 02.01.04 Set registration period (3)
+ - #29 — US 02.04.01 Upload event poster (3)
 
 - **Ipsa (WaitingList)**
     
