@@ -24,7 +24,10 @@ We each take **1–2 small stories** that minimize dependencies. Larger stories 
    
 
 - **Zach (Profile/Admin Profiles)**
-  
+  - #9 - US 01.02.01 Provide personal info (name, email, phone) - 3 Story Points
+  - #10 - US 01.02.03 View history of previous event registration - 4 Story Points
+  - #46 - US 03.05.01 Browse profiles (Admin) - 3 Story Points
+  - #9 & #10 = Update profile information 
 
 ---
 
