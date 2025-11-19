@@ -28,7 +28,7 @@ Want to be done the with code development do we can finish documentation and pre
 * 
 
 ## Definition of Done
-* A task is complete when:
+A task is complete when:
 * The feature is implemented
 * Code is reviewed & merged
 * All tests pass
