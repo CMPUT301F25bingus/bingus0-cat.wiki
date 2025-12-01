@@ -66,6 +66,7 @@ Organizers use the app to create and manage events and handle the lottery proces
    - Name, description, time, and location
    - Registration start and end dates
    - Maximum capacity
+   - (Optional) Waitlist Cap
 2. Upload an **event poster**.
 3. Generate a unique **QR code** for promotion.
 4. Monitor the **waiting list** in real time.
@@ -74,13 +75,15 @@ Organizers use the app to create and manage events and handle the lottery proces
 7. Send notifications to selected entrants.
 8. Replace cancelled entrants by drawing new ones.
 9. View:
+   - Waitlisted entrants
    - Selected entrants
    - Cancelled entrants
    - Final enrolled list
-10. Export the final list as a **CSV file**.
+10. Export the final list (Enrolled entrants) as a **CSV file**.
 11. Send notifications to:
     - All waiting entrants
     - Selected entrants
+    - Enrolled entrants
     - Cancelled entrants
 
 ---
@@ -113,7 +116,7 @@ Administrators manage the integrity and safety of the platform.
 
 ---
 
-## ✅ Example Scenarios
+## Example Scenarios
 
 - A parent signs their child up for swimming lessons by scanning a QR code and joining a waiting list.
 - An organizer posts weekly dance classes and runs a lottery after registration closes.
