@@ -1,23 +1,3 @@
-## 📑 Table of Contents
-
-- [Home](Home)
-   - Table of Contents
-   - Brief App Overview
-- [CRC](CRC)
-   - Object-Oriented Analysis Using Class-Responsibility-Collaboration (CRC) Cards 
-- [EventMaster Storyboard & UI Flow](EventMaster-Storyboard-&-UI-Flow)
-   - Storyboard and UI Mock
-- [Previous Meetings (Sept. 1st – Nov. 5th)](Prev.-Meetings-(Sept.-1st---Nov.-5th))
-   - Summary Of work done prior
-- [Sprint Plan (Nov. 18 – Nov. 25)](Sprint-plan-(Nov.-18---Nov.-25))
-   - Sprint Planning
-- [Sprint Plan (Nov. 25 – Dec. 2)](Sprint-plan-(Nov.-25---Dec.-2))
-   - Sprint Plannig
-- [UML](UML)
-   - UML for the Current implementation of the Software
-
----
-
 # 🎟️ EventMaster – Lottery-Based Event Registration App
 
 EventMaster is an Android application designed to simplify event organization and participation using a **fair lottery-based system**. Instead of first-come-first-served registration, users join a waiting list and are randomly selected after the registration period ends. This ensures **equal access, fairness, and accessibility** for all users.
