@@ -14,7 +14,7 @@
    - Sprint Plannig
 - [UML](UML)
    - UML for the Current implementation of the Software
-
+---
 # 🎟️ EventMaster – Lottery-Based Event Registration App
 
 EventMaster is an Android application designed to simplify event organization and participation using a **fair lottery-based system**. Instead of first-come-first-served registration, users join a waiting list and are randomly selected after the registration period ends. This ensures **equal access, fairness, and accessibility** for all users.
