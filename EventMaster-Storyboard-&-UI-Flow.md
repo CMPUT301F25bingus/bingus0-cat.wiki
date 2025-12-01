@@ -4,7 +4,7 @@
 
 ## 📄 Full PDF Storyboard
 
-![EventMaster Storyboard](https://github.com/user-attachments/assets/8ef1b4d1-b15b-464b-b4c2-b7e4f300e2cc)
+![EventMaster Storyboard](https://github.com/user-attachments/assets/2e9dff20-f9cc-4d23-bf34-b4aadd72c49b)
 
 ---
 
