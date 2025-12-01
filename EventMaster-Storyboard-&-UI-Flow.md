@@ -4,10 +4,7 @@
 
 ## 📄 Full PDF Storyboard (Embedded)
 
-<embed src="https://github.com/user-attachments/files/23867538/EventMaster.pdf"
-       type="application/pdf"
-       width="100%"
-       height="1000px" />
+![EventMaster Storyboard](https://github.com/user-attachments/assets/8ef1b4d1-b15b-464b-b4c2-b7e4f300e2cc)
 
 ---
 
