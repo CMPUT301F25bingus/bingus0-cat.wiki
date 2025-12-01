@@ -10,5 +10,5 @@
 
 ## 📎 Download PDF  
 You can also download the full storyboard here:
+[Group 8.pdf](https://github.com/user-attachments/files/23867863/Group.8.pdf)
 
-[📄 Download EventMaster Storyboard PDF](https://github.com/user-attachments/files/23867538/EventMaster.pdf)
